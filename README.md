@@ -9,6 +9,8 @@ I really hope to implement gui but right now with my current skill it is unreali
 
 Download python https://www.python.org/downloads/ 3.14.7 minimal or higher if in future, then go into Python Calculator folder and Run Main.py and enjoy it, use vscode or whatever IDE you currently have.
 
+When calculating it isnt done in one promt! you first select operator then Value 1 and 2, most important do not type string into them otherwise program gives error and you get sent back to operator selection, calculator is dos style writen!
+
 Writen on Os windows 11, 64bit
 Idk about linux compatibility 
 
