@@ -15,10 +15,10 @@ def calculation(n1, n2, operation,opr_symbol):
             time.sleep(1) #wait
             return #return back to main
         Last_calc_item = prev_calc[-1] #pulls last item list
-        prev_calc.append(res) #appends to list
         res = operation(res, Last_calc_item) #deepending on operation it affects result + last_calc
         print("your calcultion is", n1, opr_symbol, n2, "=", res) #prints calcultion
         time.sleep(2)        #sleep for 2s
+        prev_calc.append(res) #appends to list
         return res    #return
     else:  #invalid input
         print("invalid input")
@@ -67,7 +67,7 @@ while True:
     elif selection == "menu":                      # Menu logic, if user select 8 he can use menu
        mainmenu()         #calls main menu
        continue  #continues code execution after func is done
-    elif selection not in ("+, -, *, /, **, %, exit, menu"):         #catches selection outside options
+    elif selection not in ("+", "-", "*", "/", "**", "%", "exit", "menu"):         #catches selection outside options
         print("\nInvalid input! Choose options.")            
         continue                                                     #selection and pasing numbers into vars
 
@@ -93,6 +93,9 @@ while True:
     elif selection == "**":
         calculation(n1, n2, operation=power, opr_symbol="**")
     elif selection == "%":
+        if n2 == 0:
+            print("ERROR: cannot divide by zero!")
+            continue
         calculation(n1, n2, operation=modulo, opr_symbol="%")    
     else:
         print("Invalid input")
